@@ -1,0 +1,6 @@
+Copilot Usage Summary
+---------------------
+- Copilot suggested secure patterns for using parameterized sqlite3 queries and input validation using express-validator.
+- Assisted in creating bcrypt-based password hashing and login flow examples.
+- Proposed test scenarios (using jest + supertest) for SQL injection and RBAC which were adapted and implemented.
+- Final code was reviewed to ensure explicit parameter binding and minimal surface for injection.
